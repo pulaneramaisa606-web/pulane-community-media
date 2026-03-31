@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Interviews | Lesotho Voice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo"><span class="logo-main">Lesotho Voice</span><span class="logo-sub">Community Media Network</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="news.html">Community News</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html" class="active">Video Interviews</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta"><a href="contact.html" class="btn btn-primary" style="padding:0.55rem 1.2rem;font-size:0.8rem;">Subscribe</a></div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a><a href="news.html">📰 News</a><a href="events.html">📅 Events</a><a href="interviews.html">🎥 Interviews</a><a href="contact.html">✉️ Contact</a>
+  </nav>
+
+  <div style="margin-top:70px;">
+    <div class="page-hero">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Video Interviews</span></div>
+      <h1>Video Interviews & Gallery</h1>
+      <p>In-depth conversations, photo essays, and visual stories from across Lesotho</p>
+    </div>
+  </div>
+
+  <!-- FEATURED VIDEO -->
+  <section style="background:var(--charcoal);padding:4rem 0;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center;" id="featuredVideoLayout">
+        <div class="video-embed" style="border-radius:14px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,0.5);" data-animate>
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Featured Interview" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div data-animate data-animate-delay="1">
+          <span class="tag">🎥 Featured Interview</span>
+          <h2 style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;color:white;margin:1rem 0 0.75rem;line-height:1.2;">Mayor Lebohang Makhele on Maseru's Bold Urban Transformation</h2>
+          <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(255,255,255,0.65);line-height:1.7;margin-bottom:1.5rem;">In this exclusive 45-minute conversation, Maseru's mayor shares the ambitious 5-year plan to modernise the capital city, tackle unemployment, and create sustainable housing for Lesotho's growing urban population.</p>
+          <div style="display:flex;gap:1.5rem;margin-bottom:1.5rem;">
+            <div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-light);">Duration</div><div style="color:white;font-weight:600;">45 min</div></div>
+            <div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-light);">Date</div><div style="color:white;font-weight:600;">March 1, 2025</div></div>
+            <div><div style="font-size:0.72rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-light);">Views</div><div style="color:white;font-weight:600;">12,450</div></div>
+          </div>
+          <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1.5rem;">
+            <p style="font-size:0.78rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold-light);margin-bottom:0.5rem;">Topics Covered:</p>
+            <ul style="display:flex;flex-wrap:wrap;gap:0.5rem;list-style:none;">
+              <li><span class="tag tag--outline" style="border-color:rgba(232,184,75,0.4);color:rgba(255,255,255,0.7);font-size:0.7rem;">Urban Planning</span></li>
+              <li><span class="tag tag--outline" style="border-color:rgba(232,184,75,0.4);color:rgba(255,255,255,0.7);font-size:0.7rem;">Housing</span></li>
+              <li><span class="tag tag--outline" style="border-color:rgba(232,184,75,0.4);color:rgba(255,255,255,0.7);font-size:0.7rem;">Youth Employment</span></li>
+              <li><span class="tag tag--outline" style="border-color:rgba(232,184,75,0.4);color:rgba(255,255,255,0.7);font-size:0.7rem;">Infrastructure</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO GRID -->
+  <section class="section-pad" style="background:var(--warm-white);">
+    <div class="container">
+      <div data-animate>
+        <div class="section-label">🎬 All Interviews</div>
+        <h2 class="section-title">Voices of Our Community</h2>
+        <div class="editorial-divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <!-- Tabs -->
+      <div style="display:flex;gap:0.5rem;margin-bottom:2rem;flex-wrap:wrap;" data-animate>
+        <button class="category-pill active" onclick="filterVids('all',this)">All</button>
+        <button class="category-pill" onclick="filterVids('leadership',this)">👑 Leadership</button>
+        <button class="category-pill" onclick="filterVids('women',this)">♀ Women</button>
+        <button class="category-pill" onclick="filterVids('youth',this)">🌟 Youth</button>
+        <button class="category-pill" onclick="filterVids('culture',this)">🎭 Culture</button>
+        <button class="category-pill" onclick="filterVids('health',this)">❤️ Health</button>
+      </div>
+
+      <div class="videos-grid" id="videosGrid">
+
+        <div class="video-card" data-animate data-vid-cat="women">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Women Interview" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;flex-wrap:wrap;"><span class="tag tag--gold">Women</span><span style="font-size:0.73rem;color:var(--text-muted);">32 min · 8.2K views</span></div>
+            <h3 class="video-title">The Rise of Basotho Female Entrepreneurs</h3>
+            <p class="video-desc">Meet the inspiring women transforming Lesotho's economy, from garment factories to tech startups...</p>
+            <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--cream);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.75rem;color:var(--text-muted);">📅 Feb 22, 2025</span>
+              <a href="#" style="font-size:0.78rem;font-weight:600;color:var(--crimson);">Watch →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card" data-animate data-animate-delay="1" data-vid-cat="youth">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Youth Interview" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;flex-wrap:wrap;"><span class="tag" style="background:var(--dark-brown);">Youth</span><span style="font-size:0.73rem;color:var(--text-muted);">24 min · 6.5K views</span></div>
+            <h3 class="video-title">Generation Change: Young Basotho Redefining Their Future</h3>
+            <p class="video-desc">Young innovators, artists, and activists share what it means to be Basotho in the digital age...</p>
+            <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--cream);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.75rem;color:var(--text-muted);">📅 Feb 15, 2025</span>
+              <a href="#" style="font-size:0.78rem;font-weight:600;color:var(--crimson);">Watch →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card" data-animate data-animate-delay="2" data-vid-cat="culture">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Culture Interview" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;flex-wrap:wrap;"><span class="tag" style="background:#6B4C35;">Culture</span><span style="font-size:0.73rem;color:var(--text-muted);">41 min · 14K views</span></div>
+            <h3 class="video-title">The Living Tradition of Basotho Blanket Weaving</h3>
+            <p class="video-desc">Master weavers share the stories, symbolism, and sacred knowledge embedded in every Basotho blanket pattern...</p>
+            <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--cream);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.75rem;color:var(--text-muted);">📅 Feb 8, 2025</span>
+              <a href="#" style="font-size:0.78rem;font-weight:600;color:var(--crimson);">Watch →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card" data-animate data-vid-cat="health">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Health Interview" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;flex-wrap:wrap;"><span class="tag">Health</span><span style="font-size:0.73rem;color:var(--text-muted);">28 min · 5.1K views</span></div>
+            <h3 class="video-title">Dr. Nthabiseng on Breaking Mental Health Stigma</h3>
+            <p class="video-desc">A leading psychiatrist speaks about the state of mental health in Lesotho and what communities can do to support one another...</p>
+            <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--cream);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.75rem;color:var(--text-muted);">📅 Jan 30, 2025</span>
+              <a href="#" style="font-size:0.78rem;font-weight:600;color:var(--crimson);">Watch →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card" data-animate data-animate-delay="1" data-vid-cat="leadership">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Leadership Interview" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;flex-wrap:wrap;"><span class="tag" style="background:var(--crimson-dark);">Leadership</span><span style="font-size:0.73rem;color:var(--text-muted);">50 min · 11.3K views</span></div>
+            <h3 class="video-title">Prime Minister on Lesotho's SADC Presidency Priorities</h3>
+            <p class="video-desc">An exclusive interview on Lesotho's diplomatic agenda, regional integration, and what the SADC presidency means for ordinary citizens...</p>
+            <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--cream);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.75rem;color:var(--text-muted);">📅 Jan 20, 2025</span>
+              <a href="#" style="font-size:0.78rem;font-weight:600;color:var(--crimson);">Watch →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card" data-animate data-animate-delay="2" data-vid-cat="youth">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Youth Culture Interview" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;flex-wrap:wrap;"><span class="tag" style="background:var(--dark-brown);">Youth</span><span style="font-size:0.73rem;color:var(--text-muted);">19 min · 7.9K views</span></div>
+            <h3 class="video-title">Sesotho Hip-Hop: How Music is Preserving Language & Culture</h3>
+            <p class="video-desc">Young Sesotho-language rappers discuss how hip-hop is becoming an unexpected champion of cultural preservation among Lesotho's youth...</p>
+            <div style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid var(--cream);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.75rem;color:var(--text-muted);">📅 Jan 12, 2025</span>
+              <a href="#" style="font-size:0.78sm;font-weight:600;color:var(--crimson);">Watch →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY SECTION -->
+  <section class="section-pad" style="background:var(--cream);">
+    <div class="container">
+      <div data-animate>
+        <div class="section-label">📸 Photo Gallery</div>
+        <h2 class="section-title">Lesotho Through Our Lens</h2>
+        <p class="section-subtitle">Stunning photography from our community journalists documenting daily life across the Kingdom.</p>
+        <div class="editorial-divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <!-- Masonry-style Gallery -->
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto;gap:0.75rem;" data-animate>
+        <div style="grid-column:1/3;grid-row:1/3;border-radius:12px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:1;">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:5rem;background:linear-gradient(135deg,#3D5A3E,#7A9B5E);transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">🏔️</div>
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,0.8));padding:1.5rem 1.25rem;opacity:0;transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+            <p style="color:white;font-weight:700;font-size:1rem;font-family:'Playfair Display',serif;">Maluti Mountains at Sunrise</p>
+            <p style="color:rgba(255,255,255,0.7);font-size:0.78rem;">Photo: Teboho Mosala · Thaba-Tseka</p>
+          </div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:1;">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:linear-gradient(135deg,#5C2E1E,#A05A32);transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">👗</div>
+          <div style="position:absolute;inset:0;background:rgba(0,0,0,0.3);opacity:0;display:flex;align-items:flex-end;padding:0.75rem;transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'"><p style="color:white;font-size:0.8rem;font-weight:600;">Traditional Basotho Dress</p></div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:1;">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:linear-gradient(135deg,#1E3D5C,#3A7AB0);transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">💧</div>
+          <div style="position:absolute;inset:0;background:rgba(0,0,0,0.3);opacity:0;display:flex;align-items:flex-end;padding:0.75rem;transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'"><p style="color:white;font-size:0.8rem;font-weight:600;">Katse Dam, Lesotho Highlands</p></div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:1;">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:linear-gradient(135deg,#4A3A1E,#8C6E3C);transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">🐑</div>
+          <div style="position:absolute;inset:0;background:rgba(0,0,0,0.3);opacity:0;display:flex;align-items:flex-end;padding:0.75rem;transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'"><p style="color:white;font-size:0.8rem;font-weight:600;">Mohair Sheep, Highlands</p></div>
+        </div>
+        <div style="border-radius:12px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:1;">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:linear-gradient(135deg,#2C4A1E,#5C8A3C);transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">🌾</div>
+          <div style="position:absolute;inset:0;background:rgba(0,0,0,0.3);opacity:0;display:flex;align-items:flex-end;padding:0.75rem;transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'"><p style="color:white;font-size:0.8rem;font-weight:600;">Maize Fields, Berea</p></div>
+        </div>
+        <div style="grid-column:4;border-radius:12px;overflow:hidden;position:relative;cursor:pointer;aspect-ratio:1;">
+          <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:linear-gradient(135deg,#3A1A1A,#7A2B2B);transition:transform 0.6s;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">🎭</div>
+          <div style="position:absolute;inset:0;background:rgba(0,0,0,0.3);opacity:0;display:flex;align-items:flex-end;padding:0.75rem;transition:opacity 0.3s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'"><p style="color:white;font-size:0.8rem;font-weight:600;">Cultural Dance Performance</p></div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:2rem;" data-animate>
+        <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1rem;color:var(--text-muted);margin-bottom:1rem;">All photographs taken by our community journalists. <a href="contact.html" style="color:var(--crimson);font-weight:600;">Submit your photos →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="logo" style="margin-bottom:1rem;"><span class="logo-main">Lesotho Voice</span><span class="logo-sub">Community Media Network</span></div><p class="footer-tagline">Independent community journalism since 2015.</p><div class="social-links"><a href="#" class="social-link">𝐟</a><a href="#" class="social-link">𝕏</a><a href="#" class="social-link">▶</a><a href="#" class="social-link">◎</a></div></div>
+        <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="news.html">News</a></li><li><a href="events.html">Events</a></li><li><a href="interviews.html">Interviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Media</h4><ul><li><a href="#">Documentary Films</a></li><li><a href="#">Photo Galleries</a></li><li><a href="#">Audio Stories</a></li><li><a href="#">Submit Media</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:media@lesothovoice.ls">media@lesothovoice.ls</a></li><li><a href="contact.html">Submit a Video</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Lesotho Voice. All rights reserved.</p><div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => document.getElementById('siteHeader').classList.toggle('scrolled', window.scrollY > 50));
+    document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('open'));
+    const obs = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('visible')), {threshold:0.08});
+    document.querySelectorAll('[data-animate]').forEach(el => obs.observe(el));
+
+    function filterVids(cat, btn) {
+      document.querySelectorAll('.category-pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#videosGrid .video-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.vidCat === cat) ? '' : 'none';
+      });
+    }
+
+    if (window.innerWidth < 900) {
+      document.getElementById('featuredVideoLayout').style.gridTemplateColumns = '1fr';
+    }
+  </script>
+</body>
+</html>

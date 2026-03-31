@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesotho Voice | Community Media Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-main">Lesotho Voice</span>
+        <span class="logo-sub">Community Media Network</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="news.html">Community News</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html">Video Interviews</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <span class="nav-date" id="navDate"></span>
+        <a href="contact.html" class="btn btn-primary" style="padding:0.55rem 1.2rem;font-size:0.8rem;">Subscribe</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="news.html">📰 Community News</a>
+    <a href="events.html">📅 Events Calendar</a>
+    <a href="interviews.html">🎥 Video Interviews</a>
+    <a href="contact.html">✉️ Contact</a>
+  </nav>
+
+  <!-- BREAKING NEWS TICKER -->
+  <div class="news-ticker">
+    <div class="ticker-inner container">
+      <div class="ticker-label">🔴 Breaking</div>
+      <div class="ticker-track" id="ticker">
+        <span>Maseru City Council approves new community development budget for 2025</span>
+        <span>Local farmers celebrate record harvest season after successful irrigation project</span>
+        <span>New youth empowerment centre opens doors in Ha Thamae</span>
+        <span>Lesotho National University launches media scholarship programme</span>
+        <span>Community radio station celebrates 10 years of service to Maseru district</span>
+        <span>Maseru City Council approves new community development budget for 2025</span>
+        <span>Local farmers celebrate record harvest season after successful irrigation project</span>
+        <span>New youth empowerment centre opens doors in Ha Thamae</span>
+        <span>Lesotho National University launches media scholarship programme</span>
+        <span>Community radio station celebrates 10 years of service to Maseru district</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span>Your Community, Your Stories</span>
+        </div>
+        <h1>The <em>Voice</em> That Brings Lesotho Together</h1>
+        <p class="hero-desc">
+          Independent community journalism dedicated to amplifying the stories, events, and voices that shape our mountain kingdom — from Ha Thamae to the highlands.
+        </p>
+        <div class="hero-actions">
+          <a href="news.html" class="btn btn-primary">📰 Read Latest News</a>
+          <a href="interviews.html" class="btn btn-outline" style="color:rgba(255,255,255,0.9);border-color:rgba(255,255,255,0.35);">🎥 Watch Interviews</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num" data-count="12400">12,400+</div>
+            <div class="hero-stat-label">Community Members</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-count="340">340+</div>
+            <div class="hero-stat-label">Stories Published</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-count="8">8</div>
+            <div class="hero-stat-label">Districts Covered</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-cards">
+        <a href="news.html" class="hero-card">
+          <div class="hero-card-meta">
+            <span class="tag">Top Story</span>
+            <span class="hero-card-arrow">→</span>
+          </div>
+          <h3>Maseru's New Community Hub Opens Its Doors to 5,000 Residents</h3>
+          <p>The long-awaited community centre in the heart of the capital officially opened, offering services from healthcare to digital literacy...</p>
+        </a>
+        <a href="news.html" class="hero-card">
+          <div class="hero-card-meta">
+            <span class="tag tag--gold">Agriculture</span>
+            <span class="hero-card-arrow">→</span>
+          </div>
+          <h3>Record Wool & Mohair Exports Bring Hope to Lesotho Highlands Farmers</h3>
+          <p>Highland herders see 23% increase in earnings as global demand for Lesotho mohair surges...</p>
+        </a>
+        <a href="events.html" class="hero-card">
+          <div class="hero-card-meta">
+            <span class="tag tag--outline" style="border-color:rgba(232,184,75,0.5);color:var(--gold-light);">Upcoming Event</span>
+            <span class="hero-card-arrow">→</span>
+          </div>
+          <h3>Lesotho Cultural Festival 2025 — A Celebration of Basotho Heritage</h3>
+          <p>Three days of music, food, traditional attire and storytelling at the National Stadium...</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED STORIES -->
+  <section class="section-pad" style="background: var(--warm-white);">
+    <div class="container">
+      <div data-animate>
+        <div class="section-label">📰 Featured Stories</div>
+        <h2 class="section-title">Stories Shaping Our Community</h2>
+        <div class="editorial-divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <div class="stories-grid">
+        <!-- Featured Big Card -->
+        <article class="story-card featured" data-animate data-animate-delay="1">
+          <div class="story-img">
+            <div class="story-img-placeholder" style="background:linear-gradient(135deg,#5C3D2E,#8B5E3C);">🏔️</div>
+          </div>
+          <div class="story-body">
+            <div class="story-meta">
+              <span class="tag">Health</span>
+              <span class="story-date">📅 March 10, 2025</span>
+            </div>
+            <h2 class="story-title">New Mobile Clinic Reaches Remote Lesotho Villages, Serving Thousands Without Healthcare</h2>
+            <p class="story-excerpt">
+              A coalition of NGOs and the Ministry of Health has launched a fleet of mobile clinics that are bringing essential medical services to villages where residents previously had to travel over 60km for basic care...
+            </p>
+            <div class="pull-quote">
+              <p>"For the first time in my life, a doctor came to my village. My children were vaccinated right here."</p>
+              <cite>— 'Mè Ntsoaki Molefe, Ha Sekake</cite>
+            </div>
+            <a href="news.html" class="story-read-more">Read Full Story →</a>
+          </div>
+        </article>
+
+        <!-- Small Cards -->
+        <article class="story-card" data-animate data-animate-delay="2">
+          <div class="story-img" style="aspect-ratio:16/9;">
+            <div class="story-img-placeholder" style="background:linear-gradient(135deg,#2C4A1E,#5C8A3C);">🌾</div>
+          </div>
+          <div class="story-body">
+            <div class="story-meta">
+              <span class="tag tag--gold">Agriculture</span>
+              <span class="story-date">📅 Mar 8, 2025</span>
+            </div>
+            <h3 class="story-title">Highlands Farmers Embrace Solar-Powered Irrigation</h3>
+            <p class="story-excerpt">New solar irrigation systems are transforming subsistence farming in the Lesotho highlands, reducing dependency on unreliable rainfall...</p>
+            <a href="news.html" class="story-read-more">Read More →</a>
+          </div>
+        </article>
+
+        <article class="story-card" data-animate data-animate-delay="3">
+          <div class="story-img" style="aspect-ratio:16/9;">
+            <div class="story-img-placeholder" style="background:linear-gradient(135deg,#1A2A4A,#2C4A8C);">🎓</div>
+          </div>
+          <div class="story-body">
+            <div class="story-meta">
+              <span class="tag" style="background:var(--dark-brown);">Education</span>
+              <span class="story-date">📅 Mar 6, 2025</span>
+            </div>
+            <h3 class="story-title">Youth Tech Hub in Maseru Trains 200 Students in Coding</h3>
+            <p class="story-excerpt">A new initiative supported by local tech entrepreneurs is bringing digital skills to young Basotho, opening doors to global remote work opportunities...</p>
+            <a href="news.html" class="story-read-more">Read More →</a>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align:center;margin-top:3rem;" data-animate>
+        <a href="news.html" class="btn btn-outline">View All Stories &nbsp;→</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY STRIP -->
+  <section class="section-pad" style="background:var(--cream);">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;" data-animate>
+        <div>
+          <div class="section-label">📸 Local Gallery</div>
+          <h2 class="section-title">Life Across Our Mountain Kingdom</h2>
+          <p class="section-subtitle">A visual celebration of Basotho culture, landscapes, and community life — captured by our local photographers.</p>
+          <br>
+          <a href="interviews.html" class="btn btn-primary">🖼️ Full Gallery</a>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-img-placeholder" style="background:linear-gradient(135deg,#3D5A3E,#7A9B5E);">🏔️</div>
+            <div class="gallery-overlay"><span class="gallery-caption">Maluti Mountains at Sunrise</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-img-placeholder" style="background:linear-gradient(135deg,#5C2E1E,#A05A32);">🎭</div>
+            <div class="gallery-overlay"><span class="gallery-caption">Basotho Cultural Dance</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-img-placeholder" style="background:linear-gradient(135deg,#1E3D5C,#3A7AB0);">💧</div>
+            <div class="gallery-overlay"><span class="gallery-caption">Katse Dam, Highland Water Project</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-img-placeholder" style="background:linear-gradient(135deg,#4A3A1E,#8C6E3C);">🐑</div>
+            <div class="gallery-overlay"><span class="gallery-caption">Highland Shepherds</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS PREVIEW -->
+  <section class="section-pad section-dark">
+    <div class="container">
+      <div data-animate>
+        <div class="section-label">📅 What's Happening</div>
+        <h2 class="section-title" style="color:white;">Upcoming Community Events</h2>
+        <div class="editorial-divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <div class="events-list">
+        <div class="event-card" style="background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.08);" data-animate>
+          <div class="event-date-box" style="background:rgba(155,27,27,0.3);">
+            <div class="event-day" style="color:var(--gold-light);">18</div>
+            <div class="event-month" style="color:rgba(255,255,255,0.5);">MAR</div>
+          </div>
+          <div>
+            <h3 class="event-title" style="color:white;">Lesotho Cultural & Heritage Festival 2025</h3>
+            <div class="event-meta" style="color:rgba(255,255,255,0.5);">
+              <span>📍 National Stadium, Maseru</span>
+              <span>🕐 09:00 – 18:00</span>
+              <span>🎫 Free Entry</span>
+            </div>
+          </div>
+          <a href="events.html" class="btn btn-gold" style="white-space:nowrap;">RSVP</a>
+        </div>
+
+        <div class="event-card" style="background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.08);" data-animate data-animate-delay="1">
+          <div class="event-date-box" style="background:rgba(155,27,27,0.3);">
+            <div class="event-day" style="color:var(--gold-light);">22</div>
+            <div class="event-month" style="color:rgba(255,255,255,0.5);">MAR</div>
+          </div>
+          <div>
+            <h3 class="event-title" style="color:white;">Community Town Hall: Youth Employment in Lesotho</h3>
+            <div class="event-meta" style="color:rgba(255,255,255,0.5);">
+              <span>📍 Maseru City Hall</span>
+              <span>🕐 14:00 – 17:00</span>
+              <span>🎫 Free</span>
+            </div>
+          </div>
+          <a href="events.html" class="btn btn-gold" style="white-space:nowrap;">Register</a>
+        </div>
+
+        <div class="event-card" style="background:rgba(255,255,255,0.07);border-color:rgba(255,255,255,0.08);" data-animate data-animate-delay="2">
+          <div class="event-date-box" style="background:rgba(155,27,27,0.3);">
+            <div class="event-day" style="color:var(--gold-light);">05</div>
+            <div class="event-month" style="color:rgba(255,255,255,0.5);">APR</div>
+          </div>
+          <div>
+            <h3 class="event-title" style="color:white;">Highlands Marathon & Charity Run 2025</h3>
+            <div class="event-meta" style="color:rgba(255,255,255,0.5);">
+              <span>📍 Semonkong Falls</span>
+              <span>🕐 06:00</span>
+              <span>🎫 M150 Registration</span>
+            </div>
+          </div>
+          <a href="events.html" class="btn btn-gold" style="white-space:nowrap;">Register</a>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:2.5rem;" data-animate>
+        <a href="events.html" class="btn btn-outline" style="color:white;border-color:rgba(255,255,255,0.3);">View Full Events Calendar →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO INTERVIEWS PREVIEW -->
+  <section class="section-pad" style="background:var(--warm-white);">
+    <div class="container">
+      <div data-animate>
+        <div class="section-label">🎥 Featured Interviews</div>
+        <h2 class="section-title">Voices of Our Community</h2>
+        <p class="section-subtitle">In-depth conversations with the people, leaders, and changemakers shaping life in Lesotho.</p>
+        <div class="editorial-divider"><div class="divider-diamond"></div></div>
+      </div>
+
+      <div class="videos-grid">
+        <div class="video-card" data-animate>
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Community Interview 1" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;align-items:center;margin-bottom:0.5rem;"><span class="tag">Interview</span><span style="font-size:0.75rem;color:var(--text-muted);">18 min</span></div>
+            <h3 class="video-title">Mayor on Maseru's 5-Year Urban Development Vision</h3>
+            <p class="video-desc">An exclusive sit-down with Maseru's mayor discussing infrastructure, housing, and the future of the capital city...</p>
+          </div>
+        </div>
+        <div class="video-card" data-animate data-animate-delay="1">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Community Interview 2" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;align-items:center;margin-bottom:0.5rem;"><span class="tag tag--gold">Documentary</span><span style="font-size:0.75rem;color:var(--text-muted);">32 min</span></div>
+            <h3 class="video-title">Women in Business: The Rise of Basotho Female Entrepreneurs</h3>
+            <p class="video-desc">Meet the inspiring women who are transforming the economy from the ground up across Lesotho's districts...</p>
+          </div>
+        </div>
+        <div class="video-card" data-animate data-animate-delay="2">
+          <div class="video-embed">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Community Interview 3" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="video-body">
+            <div style="display:flex;gap:0.5rem;align-items:center;margin-bottom:0.5rem;"><span class="tag" style="background:var(--dark-brown);">Youth</span><span style="font-size:0.75rem;color:var(--text-muted);">24 min</span></div>
+            <h3 class="video-title">Generation Change: Young Basotho Redefining Their Future</h3>
+            <p class="video-desc">Young innovators, artists, and activists share what it means to be Basotho in the digital age...</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:3rem;" data-animate>
+        <a href="interviews.html" class="btn btn-primary">🎬 Watch All Interviews</a>
+      </div>
+    </div>
+  </section>
+
+  NEWSLETTER BANNER
+  <section style="background:linear-gradient(135deg,var(--crimson-dark),var(--crimson));padding:4rem 0;position:relative;overflow:hidden;">
+    <div class="container" style="position:relative;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;">
+      <div data-animate>
+        <div class="section-label" style="color:var(--gold-light);">✉️ Stay Informed</div>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.5rem);color:white;font-weight:900;margin-bottom:0.5rem;">Never Miss a Story</h2>
+        <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:rgba(255,255,255,0.75);">Join 12,400 community members getting our weekly digest delivered to their inbox.</p>
+      </div>
+      <div data-animate data-animate-delay="1" style="min-width:320px;">
+        <div style="display:flex;gap:0.5rem;">
+          <input type="email" placeholder="your@email.com" style="flex:1;padding:0.85rem 1rem;border-radius:6px 0 0 6px;border:none;font-size:0.9rem;outline:none;background:rgba(255,255,255,0.95);" />
+          <button class="btn" style="background:var(--charcoal);color:white;border-radius:0 6px 6px 0;white-space:nowrap;">Subscribe</button>
+        </div>
+        <p style="font-size:0.72rem;color:rgba(255,255,255,0.5);margin-top:0.5rem;">No spam. Unsubscribe anytime. We respect your privacy.</p>
+      </div>
+    </div>
+  </section> 
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom:1rem;">
+            <span class="logo-main">Lesotho Voice</span>
+            <span class="logo-sub">Community Media Network</span>
+          </div>
+          <p class="footer-tagline">Independent community journalism dedicated to the people, stories, and spirit of the Kingdom of Lesotho — since 2015.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">𝐟</a>
+            <a href="#" class="social-link" title="Twitter/X">𝕏</a>
+            <a href="#" class="social-link" title="YouTube">▶</a>
+            <a href="#" class="social-link" title="Instagram">◎</a>
+            <a href="#" class="social-link" title="WhatsApp">✆</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">Community News</a></li>
+            <li><a href="events.html">Events Calendar</a></li>
+            <li><a href="interviews.html">Video Interviews</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="news.html">Politics & Governance</a></li>
+            <li><a href="news.html">Health & Wellness</a></li>
+            <li><a href="news.html">Agriculture</a></li>
+            <li><a href="news.html">Education</a></li>
+            <li><a href="news.html">Culture & Heritage</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:news@lesothovoice.ls">news@lesothovoice.ls</a></li>
+            <li><a href="tel:+26622000000">+266 2200 0000</a></li>
+            <li><a href="contact.html">Pitso Ground, Maseru</a></li>
+            <li><a href="contact.html">Submit a Story Tip</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Lesotho Voice Community Media Network. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Editorial Standards</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Date display
+    document.getElementById('navDate').textContent = new Date().toLocaleDateString('en-US', {weekday:'short',month:'short',day:'numeric',year:'numeric'});
+
+    // Scroll header
+    window.addEventListener('scroll', () => {
+      document.getElementById('siteHeader').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Hamburger
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('mobileNav').classList.toggle('open');
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

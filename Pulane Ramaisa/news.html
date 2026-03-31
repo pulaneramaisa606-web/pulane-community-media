@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community News | Lesotho Voice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-main">Lesotho Voice</span>
+        <span class="logo-sub">Community Media Network</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="news.html" class="active">Community News</a>
+        <a href="events.html">Events</a>
+        <a href="interviews.html">Video Interviews</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary" style="padding:0.55rem 1.2rem;font-size:0.8rem;">Subscribe</a>
+      </div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Home</a>
+    <a href="news.html">📰 Community News</a>
+    <a href="events.html">📅 Events Calendar</a>
+    <a href="interviews.html">🎥 Video Interviews</a>
+    <a href="contact.html">✉️ Contact</a>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div style="margin-top:70px;">
+    <div class="page-hero">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>›</span> <span>Community News</span>
+      </div>
+      <h1>Community News</h1>
+      <p>In-depth reporting on what matters most to our communities</p>
+    </div>
+  </div>
+
+  <!-- BREAKING TICKER -->
+  <div class="news-ticker">
+    <div class="ticker-inner container">
+      <div class="ticker-label">🔴 Latest</div>
+      <div class="ticker-track">
+        <span>Government announces new housing project for Maseru suburbs</span>
+        <span>Lesotho Power Authority restores electricity to 15 rural villages</span>
+        <span>National Football Team qualifies for COSAFA Cup semi-finals</span>
+        <span>New scholarship programme opens for Lesotho students in STEM fields</span>
+        <span>Government announces new housing project for Maseru suburbs</span>
+        <span>Lesotho Power Authority restores electricity to 15 rural villages</span>
+        <span>National Football Team qualifies for COSAFA Cup semi-finals</span>
+        <span>New scholarship programme opens for Lesotho students in STEM fields</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <section class="section-pad" style="background:var(--warm-white);">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:3rem;" id="newsLayout">
+
+        <!-- MAIN COLUMN -->
+        <div>
+          <!-- Category Filter -->
+          <div class="category-pills" data-animate>
+            <button class="category-pill active" onclick="filterNews('all',this)">All Stories</button>
+            <button class="category-pill" onclick="filterNews('politics',this)">🏛️ Politics</button>
+            <button class="category-pill" onclick="filterNews('health',this)">❤️ Health</button>
+            <button class="category-pill" onclick="filterNews('agriculture',this)">🌾 Agriculture</button>
+            <button class="category-pill" onclick="filterNews('education',this)">🎓 Education</button>
+            <button class="category-pill" onclick="filterNews('culture',this)">🎭 Culture</button>
+            <button class="category-pill" onclick="filterNews('business',this)">💼 Business</button>
+          </div>
+
+          <!-- Top Story -->
+          <article class="story-card" style="display:grid;grid-template-columns:1fr 1fr;gap:0;margin-bottom:2rem;" data-animate data-category="health">
+            <div class="story-img" style="aspect-ratio:auto;min-height:300px;">
+              <div class="story-img-placeholder" style="background:linear-gradient(135deg,#5C3D2E,#8B5E3C);height:100%;">🏥</div>
+            </div>
+            <div class="story-body" style="padding:2rem;">
+              <div class="story-meta">
+                <span class="tag">Health</span>
+                <span class="story-date">📅 March 10, 2025</span>
+              </div>
+              <h2 class="story-title" style="font-size:1.4rem;">Mobile Clinics Transform Healthcare Access in Remote Lesotho Villages</h2>
+              <p class="story-excerpt">A coalition of NGOs and the Ministry of Health has launched a fleet of mobile clinics, bringing essential medical services to villages where residents previously had to travel over 60km for basic care. The initiative, funded partly by international donors, aims to reach over 50,000 people by the end of 2025...</p>
+              <ul style="list-style:disc;padding-left:1.25rem;font-size:0.85rem;color:var(--text-muted);margin:1rem 0;line-height:2;">
+                <li>24 villages already served since launch</li>
+                <li>Over 3,200 patients treated in first month</li>
+                <li>Vaccination rates up 67% in target areas</li>
+              </ul>
+              <a href="#" class="btn btn-primary" style="font-size:0.82rem;padding:0.65rem 1.4rem;">Read Full Story →</a>
+            </div>
+          </article>
+
+          <!-- News Grid -->
+          <div id="newsGrid" style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
+
+            <article class="story-card" data-animate data-category="agriculture">
+              <div class="story-img" style="aspect-ratio:16/9;">
+                <div class="story-img-placeholder" style="background:linear-gradient(135deg,#2C4A1E,#5C8A3C);">🌾</div>
+              </div>
+              <div class="story-body">
+                <div class="story-meta"><span class="tag tag--gold">Agriculture</span><span class="story-date">Mar 8</span></div>
+                <h3 class="story-title">Solar Irrigation Boosts Crop Yields for 800 Lesotho Farmers</h3>
+                <p class="story-excerpt">A government-backed solar irrigation programme is transforming subsistence farming, with participating farmers reporting yields up to 300% higher than before...</p>
+                <ul style="list-style:disc;padding-left:1.1rem;font-size:0.8rem;color:var(--text-muted);line-height:2;margin-bottom:1rem;">
+                  <li>800 farmers enrolled in first phase</li>
+                  <li>Covers Berea and Leribe districts</li>
+                </ul>
+                <a href="#" class="story-read-more">Read Full Story →</a>
+              </div>
+            </article>
+
+            <article class="story-card" data-animate data-animate-delay="1" data-category="education">
+              <div class="story-img" style="aspect-ratio:16/9;">
+                <div class="story-img-placeholder" style="background:linear-gradient(135deg,#1A2A4A,#2C4A8C);">🎓</div>
+              </div>
+              <div class="story-body">
+                <div class="story-meta"><span class="tag" style="background:var(--dark-brown);">Education</span><span class="story-date">Mar 6</span></div>
+                <h3 class="story-title">Coding Bootcamp Trains 200 Maseru Youth in Digital Skills</h3>
+                <p class="story-excerpt">A new tech initiative backed by local entrepreneurs is equipping young Basotho with in-demand programming skills, opening doors to global remote work...</p>
+                <ul style="list-style:disc;padding-left:1.1rem;font-size:0.8rem;color:var(--text-muted);line-height:2;margin-bottom:1rem;">
+                  <li>Free 3-month intensive programme</li>
+                  <li>90% employment rate for graduates</li>
+                </ul>
+                <a href="#" class="story-read-more">Read Full Story →</a>
+              </div>
+            </article>
+
+            <article class="story-card" data-animate data-category="politics">
+              <div class="story-img" style="aspect-ratio:16/9;">
+                <div class="story-img-placeholder" style="background:linear-gradient(135deg,#3A1A1A,#7A2B2B);">🏛️</div>
+              </div>
+              <div class="story-body">
+                <div class="story-meta"><span class="tag">Politics</span><span class="story-date">Mar 5</span></div>
+                <h3 class="story-title">National Assembly Passes New Local Government Decentralisation Act</h3>
+                <p class="story-excerpt">A landmark bill giving communities more control over local budgets and development planning was passed with broad cross-party support this week...</p>
+                <ul style="list-style:disc;padding-left:1.1rem;font-size:0.8rem;color:var(--text-muted);line-height:2;margin-bottom:1rem;">
+                  <li>10 districts gain expanded authority</li>
+                  <li>Effective from July 2025</li>
+                </ul>
+                <a href="#" class="story-read-more">Read Full Story →</a>
+              </div>
+            </article>
+
+            <article class="story-card" data-animate data-animate-delay="1" data-category="culture">
+              <div class="story-img" style="aspect-ratio:16/9;">
+                <div class="story-img-placeholder" style="background:linear-gradient(135deg,#4A2E1A,#9B5E32);">🎭</div>
+              </div>
+              <div class="story-body">
+                <div class="story-meta"><span class="tag" style="background:#6B4C35;">Culture</span><span class="story-date">Mar 3</span></div>
+                <h3 class="story-title">Basotho Blanket Designers Win International Fashion Recognition</h3>
+                <p class="story-excerpt">Two Lesotho designers have been selected to showcase their contemporary Basotho blanket designs at the Paris African Fashion Week, bringing international spotlight to traditional craftsmanship...</p>
+                <ul style="list-style:disc;padding-left:1.1rem;font-size:0.8rem;color:var(--text-muted);line-height:2;margin-bottom:1rem;">
+                  <li>Designs featured at Paris Fashion Week</li>
+                  <li>Order backlog exceeds 6 months</li>
+                </ul>
+                <a href="#" class="story-read-more">Read Full Story →</a>
+              </div>
+            </article>
+
+            <article class="story-card" data-animate data-category="business">
+              <div class="story-img" style="aspect-ratio:16/9;">
+                <div class="story-img-placeholder" style="background:linear-gradient(135deg,#1A3A2E,#2E7A5C);">💼</div>
+              </div>
+              <div class="story-body">
+                <div class="story-meta"><span class="tag" style="background:#2E7A5C;">Business</span><span class="story-date">Mar 1</span></div>
+                <h3 class="story-title">Women-Owned SMEs Secure M5 Million Fund from Development Bank</h3>
+                <p class="story-excerpt">The Lesotho Development Finance Corporation announces a dedicated M5 million lending facility exclusively for women-led small businesses...</p>
+                <ul style="list-style:disc;padding-left:1.1rem;font-size:0.8rem;color:var(--text-muted);line-height:2;margin-bottom:1rem;">
+                  <li>Low 5% interest rate for qualifying SMEs</li>
+                  <li>Applications open April 1, 2025</li>
+                </ul>
+                <a href="#" class="story-read-more">Read Full Story →</a>
+              </div>
+            </article>
+
+            <article class="story-card" data-animate data-animate-delay="1" data-category="health">
+              <div class="story-img" style="aspect-ratio:16/9;">
+                <div class="story-img-placeholder" style="background:linear-gradient(135deg,#1A2E4A,#2E5A8C);">💊</div>
+              </div>
+              <div class="story-body">
+                <div class="story-meta"><span class="tag">Health</span><span class="story-date">Feb 28</span></div>
+                <h3 class="story-title">Mental Health Awareness Campaign Reaches 10,000 Basotho</h3>
+                <p class="story-excerpt">A groundbreaking community mental health campaign is breaking the stigma around psychological wellness, reaching thousands through radio, community meetings, and school programmes...</p>
+                <ul style="list-style:disc;padding-left:1.1rem;font-size:0.8rem;color:var(--text-muted);line-height:2;margin-bottom:1rem;">
+                  <li>Counselling referrals up 45%</li>
+                  <li>18 new community support groups formed</li>
+                </ul>
+                <a href="#" class="story-read-more">Read Full Story →</a>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Load More -->
+          <div style="text-align:center;margin-top:3rem;" data-animate>
+            <button class="btn btn-outline" id="loadMoreBtn" onclick="this.textContent='✓ All Stories Loaded';this.disabled=true;this.style.opacity='0.5';">
+              Load More Stories ↓
+            </button>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <!-- Search -->
+          <div style="background:white;border-radius:12px;padding:1.5rem;box-shadow:var(--shadow-sm);margin-bottom:1.5rem;" data-animate>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:1rem;">🔍 Search Stories</h4>
+            <div style="display:flex;gap:0.5rem;">
+              <input type="text" placeholder="Search news..." style="flex:1;padding:0.65rem 0.9rem;border:1.5px solid var(--light-tan);border-radius:6px;font-size:0.85rem;outline:none;font-family:'DM Sans',sans-serif;" />
+              <button class="btn btn-primary" style="padding:0.65rem 1rem;font-size:0.9rem;">→</button>
+            </div>
+          </div>
+
+          <!-- Trending -->
+          <div style="background:white;border-radius:12px;padding:1.5rem;box-shadow:var(--shadow-sm);margin-bottom:1.5rem;" data-animate>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:1.25rem;">🔥 Trending Stories</h4>
+            <ol style="list-style:none;display:flex;flex-direction:column;gap:1rem;">
+              <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--crimson);line-height:1;min-width:30px;">1</span>
+                <a href="#" style="font-size:0.85rem;font-weight:600;color:var(--charcoal);line-height:1.4;transition:color 0.2s;" onmouseover="this.style.color='var(--crimson)'" onmouseout="this.style.color='var(--charcoal)'">Mobile Clinics Transform Rural Healthcare in Lesotho</a>
+              </li>
+              <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--light-tan);line-height:1;min-width:30px;">2</span>
+                <a href="#" style="font-size:0.85rem;font-weight:600;color:var(--charcoal);line-height:1.4;transition:color 0.2s;" onmouseover="this.style.color='var(--crimson)'" onmouseout="this.style.color='var(--charcoal)'">Basotho Blanket Designers Win Paris Fashion Week Recognition</a>
+              </li>
+              <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--light-tan);line-height:1;min-width:30px;">3</span>
+                <a href="#" style="font-size:0.85rem;font-weight:600;color:var(--charcoal);line-height:1.4;transition:color 0.2s;" onmouseover="this.style.color='var(--crimson)'" onmouseout="this.style.color='var(--charcoal)'">Solar Irrigation Boosts Crop Yields for 800 Farmers</a>
+              </li>
+              <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--light-tan);line-height:1;min-width:30px;">4</span>
+                <a href="#" style="font-size:0.85rem;font-weight:600;color:var(--charcoal);line-height:1.4;transition:color 0.2s;" onmouseover="this.style.color='var(--crimson)'" onmouseout="this.style.color='var(--charcoal)'">Youth Tech Hub Trains 200 Students in Coding</a>
+              </li>
+              <li style="display:flex;gap:0.75rem;align-items:flex-start;">
+                <span style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--light-tan);line-height:1;min-width:30px;">5</span>
+                <a href="#" style="font-size:0.85rem;font-weight:600;color:var(--charcoal);line-height:1.4;transition:color 0.2s;" onmouseover="this.style.color='var(--crimson)'" onmouseout="this.style.color='var(--charcoal)'">Women-Owned SMEs Receive M5 Million Development Fund</a>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Topics -->
+          <div style="background:white;border-radius:12px;padding:1.5rem;box-shadow:var(--shadow-sm);margin-bottom:1.5rem;" data-animate>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:1rem;">📂 Browse Topics</h4>
+            <div style="display:flex;flex-direction:column;gap:0.5rem;">
+              <a href="#" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;border-radius:6px;font-size:0.85rem;color:var(--charcoal);background:var(--cream);transition:all 0.2s;" onmouseover="this.style.background='var(--crimson)';this.style.color='white'" onmouseout="this.style.background='var(--cream)';this.style.color='var(--charcoal)'">
+                <span>🏛️ Politics & Governance</span><span style="font-size:0.75rem;font-weight:700;">24</span>
+              </a>
+              <a href="#" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;border-radius:6px;font-size:0.85rem;color:var(--charcoal);background:var(--cream);transition:all 0.2s;" onmouseover="this.style.background='var(--crimson)';this.style.color='white'" onmouseout="this.style.background='var(--cream)';this.style.color='var(--charcoal)'">
+                <span>❤️ Health & Wellness</span><span style="font-size:0.75rem;font-weight:700;">18</span>
+              </a>
+              <a href="#" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;border-radius:6px;font-size:0.85rem;color:var(--charcoal);background:var(--cream);transition:all 0.2s;" onmouseover="this.style.background='var(--crimson)';this.style.color='white'" onmouseout="this.style.background='var(--cream)';this.style.color='var(--charcoal)'">
+                <span>🌾 Agriculture</span><span style="font-size:0.75rem;font-weight:700;">31</span>
+              </a>
+              <a href="#" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;border-radius:6px;font-size:0.85rem;color:var(--charcoal);background:var(--cream);transition:all 0.2s;" onmouseover="this.style.background='var(--crimson)';this.style.color='white'" onmouseout="this.style.background='var(--cream)';this.style.color='var(--charcoal)'">
+                <span>🎓 Education</span><span style="font-size:0.75rem;font-weight:700;">15</span>
+              </a>
+              <a href="#" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;border-radius:6px;font-size:0.85rem;color:var(--charcoal);background:var(--cream);transition:all 0.2s;" onmouseover="this.style.background='var(--crimson)';this.style.color='white'" onmouseout="this.style.background='var(--cream)';this.style.color='var(--charcoal)'">
+                <span>🎭 Culture & Heritage</span><span style="font-size:0.75rem;font-weight:700;">22</span>
+              </a>
+              <a href="#" style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0.75rem;border-radius:6px;font-size:0.85rem;color:var(--charcoal);background:var(--cream);transition:all 0.2s;" onmouseover="this.style.background='var(--crimson)';this.style.color='white'" onmouseout="this.style.background='var(--cream)';this.style.color='var(--charcoal)'">
+                <span>💼 Business & Economy</span><span style="font-size:0.75rem;font-weight:700;">12</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Submit tip -->
+          <div style="background:linear-gradient(135deg,var(--crimson-dark),var(--crimson));border-radius:12px;padding:1.5rem;text-align:center;" data-animate>
+            <div style="font-size:2rem;margin-bottom:0.75rem;">💡</div>
+            <h4 style="font-family:'Playfair Display',serif;font-size:1rem;color:white;margin-bottom:0.5rem;">Have a Story Tip?</h4>
+            <p style="font-size:0.82rem;color:rgba(255,255,255,0.7);margin-bottom:1rem;line-height:1.5;">Know something your community should hear? Share it with our reporters.</p>
+            <a href="contact.html" class="btn" style="background:white;color:var(--crimson);font-size:0.8rem;padding:0.65rem 1.2rem;width:100%;justify-content:center;">Submit a Tip →</a>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom:1rem;"><span class="logo-main">Lesotho Voice</span><span class="logo-sub">Community Media Network</span></div>
+          <p class="footer-tagline">Independent community journalism for the Kingdom of Lesotho — since 2015.</p>
+          <div class="social-links">
+            <a href="#" class="social-link">𝐟</a><a href="#" class="social-link">𝕏</a><a href="#" class="social-link">▶</a><a href="#" class="social-link">◎</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="news.html">Community News</a></li><li><a href="events.html">Events Calendar</a></li><li><a href="interviews.html">Video Interviews</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div class="footer-col"><h4>Topics</h4><ul><li><a href="#">Politics</a></li><li><a href="#">Health</a></li><li><a href="#">Agriculture</a></li><li><a href="#">Education</a></li><li><a href="#">Culture</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:news@lesothovoice.ls">news@lesothovoice.ls</a></li><li><a href="tel:+26622000000">+266 2200 0000</a></li><li><a href="contact.html">Submit a Story Tip</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Lesotho Voice. All rights reserved.</p><div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => document.getElementById('siteHeader').classList.toggle('scrolled', window.scrollY > 50));
+    document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('open'));
+    const observer = new IntersectionObserver(entries => entries.forEach(e => e.isIntersecting && e.target.classList.add('visible')), { threshold: 0.08 });
+    document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+
+    function filterNews(cat, btn) {
+      document.querySelectorAll('.category-pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#newsGrid article').forEach(article => {
+        if (cat === 'all' || article.dataset.category === cat) {
+          article.style.display = '';
+        } else {
+          article.style.display = 'none';
+        }
+      });
+    }
+
+    // Responsive sidebar
+    if (window.innerWidth < 900) {
+      document.getElementById('newsLayout').style.gridTemplateColumns = '1fr';
+    }
+  </script>
+</body>
+</html>
